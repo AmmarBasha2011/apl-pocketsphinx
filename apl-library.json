@@ -1,0 +1,20 @@
+{
+  "name": "pocketsphinx",
+  "package": "pocketsphinx",
+  "version": "1.0.0",
+  "title": "مكتبة pocketsphinx — مكتبة pocketsphinx للغة APL للغة APL",
+  "description": "مكتبة pocketsphinx للغة APL. كلمات عربية للغة APL تلف حزمة pocketsphinx.",
+  "entry": "pocketsphinx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pocketsphinx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pocketsphinx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pocketsphinx"
+}
