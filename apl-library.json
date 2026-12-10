@@ -3,7 +3,7 @@
  "package": "pocketsphinx",
  "version": "1.0.0",
  "title": "مكتبة pocketsphinx للغة APL",
- "description": "مكتبة pocketsphinx للغة APL. كلمات عربية للغة APL تلف حزمة pocketsphinx.",
+ "description": "التعرف على الكلام محليًا بأسماء عربية: النماذج اللغوية والتقطيع الزمني.",
  "entry": "pocketsphinx_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
