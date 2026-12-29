@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pocketsphinx للغة APL
 
 مكتبة pocketsphinx للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pocketsphinx`.
